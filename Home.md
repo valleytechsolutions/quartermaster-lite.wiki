@@ -1,21 +1,16 @@
-## Quartermaster Lite
+# Quartermaster Lite handbook
 
-A square interface for the HackberryPi CM5, with an experimental desktop installation for the ClockworkPi uConsole CM4. These guides cover **Preview 1**, which pairs Lite 0.1.0 with Quartermaster 1.5.2.
+**Preview 2** pairs Lite 0.1.1 with the full Quartermaster 1.5.2 core. It provides a dedicated 720 × 720 HackberryPi CM5 Lite image and a desktop package for an existing HackberryPi CM5 or ClockworkPi uConsole CM4 desktop.
 
-| [Install on HackberryPi](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Install-on-HackberryPi) | [Install on uConsole](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Install-on-uConsole) |
+| Start here | Route |
 | --- | --- |
-| Use your current desktop or write the CM5 Lite image to a spare microSD card. | Keep your existing operating system and install the app in a 720 × 720 window. |
+| [HackberryPi CM5 installation](Install-on-HackberryPi) | Flash a spare card on a CM5 Lite, or add the app to an existing desktop. |
+| [uConsole installation](Install-on-uConsole) | Add the app to an existing 64-bit desktop. |
+| [Controls](Controls) | Touch, keyboard and pointer actions. |
+| [Hardware checks](Hardware-checks) | Automated validation and physical checks still needed. |
 
-**Use the flashable image only on the HackberryPi CM5 Lite without eMMC.** The desktop route is available on both boards. Physical acceptance is pending.
+![Quartermaster Lite Home screen with the Nodes shortcut selected](https://raw.githubusercontent.com/valleytechsolutions/quartermaster-lite/main/docs/screens/home-nodes.png)
 
-[![The Home screen with eight tiles and a compass](https://raw.githubusercontent.com/valleytechsolutions/quartermaster-lite/11d5db1f6c32361c3be4f4c0c9bee2cfe60b6cb7/docs/screens/home.png)](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Gallery)
+The animated Home screen, session dashboard and direct navigation are part of Preview 2. The image is configured to boot into Lite and has Terminal and Chromium in Settings. The desktop ZIP leaves the current OS in place. **Use the flashable image only on a HackberryPi CM5 Lite without eMMC.** Physical handheld acceptance remains open.
 
-*Home with sample data. [See the full gallery](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Gallery).*
-
-## First steps
-
-1. Choose your installation guide above. It includes the expected checksum and removal instructions.
-2. Check the [keyboard, pointer and touch controls](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Controls) before making any settings changes.
-3. Review [hardware checks](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Hardware-checks) for your board. If a screen stays blank or a window is clipped, use [Troubleshooting](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Troubleshooting).
-
-[Preview 1 release](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.0-cm5-preview.1) · [Source and license](https://github.com/valleytechsolutions/quartermaster-lite) · [Development](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Development)
+[Preview 2 downloads](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.1-cm5-preview.2) · [Troubleshooting](Troubleshooting) · [Source and license](https://github.com/valleytechsolutions/quartermaster-lite)

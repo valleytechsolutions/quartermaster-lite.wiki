@@ -5,6 +5,7 @@
 | Arrow keys | Move the highlight. On Home, up and down keep the same column. |
 | Enter | Open the highlighted tile or confirm a selection. |
 | Esc | Go back. On Home, open the quit dialog. |
+| Back at the upper left | Return from a secondary screen. |
 | S, H, L, T | From Home, open Settings, Hardware, Logs or Stats. |
 | Tab | Open the current screen's actions where available. |
 
@@ -15,6 +16,7 @@ Look at the footer for the keys available on each screen. The compass on Home st
 | Gesture | Result |
 | --- | --- |
 | Tap a tile or footer control | Activate that control |
+| Tap Back at the upper left | Return to the previous screen |
 | Slide the trackpad | Move the selection |
 | Click the trackpad | Select the highlighted item |
 | Drag vertically | Scroll the list |

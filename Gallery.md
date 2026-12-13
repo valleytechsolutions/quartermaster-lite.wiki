@@ -1,4 +1,12 @@
-All eight frames come from Lite's 720 × 720 renderer with sample data. They show the app canvas. A physical device may add window borders or desktop panels.
+These frames come from Lite's 720 × 720 renderer with sample data. They show the app canvas. A physical device may add window borders or desktop panels.
+
+## Preview 2 Home
+
+[![Preview 2 Home with the Nodes shortcut selected](https://raw.githubusercontent.com/valleytechsolutions/quartermaster-lite/main/docs/screens/home-nodes.png)](https://raw.githubusercontent.com/valleytechsolutions/quartermaster-lite/main/docs/screens/home-nodes.png)
+
+[See the Home motion preview](https://github.com/valleytechsolutions/quartermaster-lite/blob/main/docs/screens/home-motion.webp). The compass artwork stays fixed while the selection and icons move. The image uses sample counts and GPS state.
+
+## Earlier screen samples
 
 ## Home
 

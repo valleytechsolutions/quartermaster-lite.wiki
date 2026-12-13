@@ -12,4 +12,4 @@
 **Project**
 - [Hardware checks](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Hardware-checks)
 - [Development](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Development)
-- [Preview 1](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.0-cm5-preview.1)
+- [Preview 2](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.1-cm5-preview.2)

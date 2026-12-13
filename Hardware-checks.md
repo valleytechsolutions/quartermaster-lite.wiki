@@ -1,29 +1,25 @@
-## Preview 1 verification
+# Preview 2 hardware checks
 
-| Check | Evidence |
-| --- | --- |
-| Release downloads | The compressed image, UI source ZIP and checksum file were downloaded publicly and matched the expected sizes and SHA-256 values. |
-| Image integrity | The extracted image matched its separate checksum. FAT and ext4 passed read-only checks. The installed files and permissions matched the image manifest. |
-| App startup | An ARM64 virtual machine mounted the image read-only. The desktop command ran with the image's own Python and SDL libraries, reached an idle 720 × 720 Home screen as a regular user and exited. |
-| Desktop guides | Both guides reached Home and exited in the same ARM64 environment using separate temporary home directories, the verified ZIP and SDL's dummy display. The ZIP was supplied locally. Package installation, desktop window placement and real controls still need device checks. |
-| Display | The renderer produced 89 sample frames at 720 × 720. The [gallery](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Gallery) shows selected examples. |
-| Physical handhelds | **Pending.** Software checks cannot verify a physical boot, LCD alignment, keyboard, touch, trackball, battery, audio or peripherals. |
+## Automated validation
 
-## HackberryPi CM5 checklist
+The full image was mounted in ARM64 emulation. The installed Lite 0.1.1 application imported the bundled Quartermaster 1.5.2 core as a regular user. The package audit, SSH public-key configuration, installed-file manifest, and read-only ext4 and FAT checks passed. The compressed image extracted to a file with the same SHA-256 as the tested image. Targeted ARM64 functional tests cover rendering, controls, low-battery handling and desktop installation. A native HackberryPi boot, real device reception, and screen and input alignment remain untested.
 
-- [ ] Boot through setup and reach the desktop. On the image, confirm Lite appears once after login.
-- [ ] Check the first and last pixel columns, top status line and bottom row for clipping.
-- [ ] Tap each corner tile and confirm that the correct tile opens exactly once.
-- [ ] Move between the two Home rows with both the keyboard and trackpad. Check that the column is preserved.
-- [ ] Verify speaker output and compare the battery reading with the operating system where possible.
-- [ ] Quit, confirm keyboard control returns to the desktop, then reopen the app.
+## HackberryPi CM5 Lite
 
-## uConsole CM4 checklist
+- [ ] Confirm the image boots directly into Lite and the Q20 switch routes the keyboard and trackpad to the CM5.
+- [ ] Check all four corners, the header, bottom row and each Home shortcut for clipping.
+- [ ] Tap a tile and **Back**. Test arrows, Enter, Esc, text entry and trackpad movement and click.
+- [ ] Preview an alert tone at each configured volume through the device speaker.
+- [ ] Confirm the battery reading and charging state; test the save and stop behavior near 5% with a disposable drive.
+- [ ] Confirm a valid GPS fix is required to begin a drive, then test Wi-Fi and Bluetooth counts, saved logs, GPS loss and recovery, and a sustained drive.
+- [ ] Open and close Terminal and Chromium; verify the Lite interface still responds.
+- [ ] Test public-key SSH and shutdown after changing the local pi password.
 
-- [ ] Confirm your usual desktop, display rotation and input devices still work.
-- [ ] Check the complete 720-pixel height, including the last footer row. Note any panel or title bar overlap.
-- [ ] Use the trackball to click an item. Confirm the keyboard moves the selection once per keypress.
-- [ ] Switch to another window. Confirm Lite receives keys only when focused.
-- [ ] Quit and reopen from the same launcher. Verify the existing desktop and original profile remain available.
+## uConsole desktop package
 
-[Report your results](https://github.com/valleytechsolutions/quartermaster-lite/issues) with the device model, OS and installation route. Omit identifying data and use a cropped screenshot if needed.
+- [ ] Confirm the existing desktop still works and the app opens from its icon.
+- [ ] Check the full 720-pixel window height, keyboard, trackball, touch if fitted, and returning to the desktop.
+- [ ] Check speaker, battery, GPS, radios, saved logs and drive recovery with the actual attached devices.
+- [ ] Reinstall the package and confirm saved Lite settings and drive data remain.
+
+Report device model, OS and exact steps on [project issues](https://github.com/valleytechsolutions/quartermaster-lite/issues). Remove location, device identifiers and credentials from logs and screenshots.

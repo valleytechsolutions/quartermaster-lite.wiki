@@ -1,3 +1,17 @@
+# Development
+
+## Reproduce Preview 2
+
+The [Preview 2 release](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.1-cm5-preview.2) points to the tested Lite source and pins Quartermaster 1.5.2. Clone with submodules to obtain the full runtime and tests. The desktop ZIP includes the runtime and installer for users.
+
+```sh
+git clone --recurse-submodules --branch v0.1.1-cm5-preview.2 https://github.com/valleytechsolutions/quartermaster-lite.git lite-preview-2
+cd lite-preview-2
+python3 -m qmlite --version
+```
+
+Run tests on a 64-bit Linux system with the dependencies in the install guide. The image and its installed files were checked in ARM64 emulation; physical handheld acceptance remains separate.
+
 ## Reproduce Preview 1
 
 The [release tag](https://github.com/valleytechsolutions/quartermaster-lite/releases/tag/v0.1.0-cm5-preview.1) points to [Lite 11d5db1](https://github.com/valleytechsolutions/quartermaster-lite/commit/11d5db1f6c32361c3be4f4c0c9bee2cfe60b6cb7). Its submodule uses [Quartermaster 2a44f63](https://github.com/valleytechsolutions/Quartermaster/commit/2a44f632630e21610cec29007b995c222c95806d). For a normal desktop installation, follow the [HackberryPi](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Install-on-HackberryPi) or [uConsole](https://github.com/valleytechsolutions/quartermaster-lite/wiki/Install-on-uConsole) guide.
